@@ -33,7 +33,7 @@
   Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
   am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
 
-- [ ] **T7 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
+- [ ] **T9 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
   Nutzerfund (Andi, 2026-12-12): zwei Runs heißen beide „Andi", haben aber verschiedene Sync-Codes,
   ein gemeinsames Laden aller Runs ist nicht möglich. Ursache (kein Bedienfehler): Ein Sync-Code
   gehört heute zu genau EINEM Run (`state.syncCode`, eine Zeile in `nuzlocke_saves` pro Code), und
