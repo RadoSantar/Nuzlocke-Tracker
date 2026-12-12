@@ -33,6 +33,27 @@
   Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
   am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
 
+- [ ] **T9 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
+  Nutzerfund (Andi, 2026-12-12): zwei Runs heißen beide „Andi", haben aber verschiedene Sync-Codes,
+  ein gemeinsames Laden aller Runs ist nicht möglich. Ursache (kein Bedienfehler): Ein Sync-Code
+  gehört heute zu genau EINEM Run (`state.syncCode`, eine Zeile in `nuzlocke_saves` pro Code), und
+  der Anzeigename ist nur geräte-lokal (`USERNAME_KEY`), nicht in der Cloud. „Laden" ersetzt den
+  aktiven Run komplett, ein Anhängen an einen vorhandenen Code gibt es nicht. Gewünscht (Andi hat
+  die große Variante gewählt): ein Benutzer-/Sammelcode, unter dem ALLE Runs eines Nutzers
+  gesynct werden; auf einem neuen Gerät holt ein Code alle Runs als eigene Spielstände.
+  Anforderungen: (1) weiterhin ohne Konto/Login, Sammelcode mit mind. derselben Entropie wie
+  heute; (2) Supabase per `apply_migration`: neue Tabelle bzw. Zuordnung Sammelcode→Runs, Zugriff
+  nur über neue SECURITY-DEFINER-RPCs (RLS ohne Policies wie bisher), danach
+  `get_advisors(type:"security")` (siehe CLAUDE.md "Betrieb/Infrastruktur"); (3) Migration
+  bestehender Einzelcodes: einen vorhandenen Run mit eigenem Code an einen Sammelcode anhängen
+  können, ohne dass ein Run überschrieben wird; (4) Laden über Sammelcode legt fehlende Runs als
+  NEUE Spielstände an und überschreibt nie still einen anderen lokalen Run; (5) Duo-Vergleich,
+  Soul-Link und Kurz-PIN/QR, die heute den Einzel-Code nutzen, müssen weiter funktionieren;
+  (6) Erklärtext `cloudsync` in den Einstellungen anpassen, Anzeigename ggf. mit in die Cloud.
+  Vorgehen: zuerst kurzen Entwurf (Datenmodell, RPCs, UI-Ablauf) dem Nutzer vorlegen, erst nach
+  Freigabe umsetzen. Nicht in `BACKLOG.md` vorhanden. Test-Zeilen nach Live-Tests löschen, echte
+  Nutzer-Zeilen nie anfassen. (vorgeschlagen: Projektleiter, 2026-12-12)
+
 ## Erledigte Tasks
 
 - [x] **T4 — Drei Lücken in `BACKLOG.md` nachgetragen** (erledigt vom Projektleiter auf direkte
