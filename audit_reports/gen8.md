@@ -1,7 +1,7 @@
 # Rechercheaudit — Generation 8: Galar (Schwert/Schild) inkl. DLC
 
-Stand: **recherchiert, noch NICHT umgesetzt** (Task T6, 2026-12-14). Noch keine Änderung am
-App-Code — erst nach Gegencheck durch Andi. Komplette Neu-Recherche: der alte `gen8.md` ging
+Stand: **umgesetzt in v1.9.99** (Task T6, 2026-12-14, von Andi freigegeben; Fragen aus Teil 6
+nach den dort genannten Vorschlägen bzw. Andis Entscheid entschieden). Komplette Neu-Recherche: der alte `gen8.md` ging
 verloren, nur die Kurzliste im `CHANGELOG_HTML` (Follow-up-Eintrag "Galar (Schwert/Schild, ohne
 DLC)") überlebte. **Alle Punkte dieser alten Kurzliste wurden durch die Neu-Recherche bestätigt**
 (siehe 1.2, 2.2-2.6) — plus deutlich mehr.

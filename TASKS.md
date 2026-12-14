@@ -24,18 +24,6 @@
 
 ## Offene Tasks
 
-- [ ] **T6 — Galar-Rechercheaudit inkl. DLC (Rechercheur + Übersetzer), nach T5** — Erster Schritt
-  Richtung v2.0: Für Schwert/Schild existiert kein Bericht mehr (`gen8.md` verloren, siehe
-  `audit_reports/INDEX.md`), und das DLC ist ausdrückliches v2.0-Kriterium. Der Rechercheur
-  erstellt `audit_reports/gen8.md` nach Muster `gen6.md`: Hauptspiel plus Isle of Armor und Crown
-  Tundra, Existenz- UND Reihenfolge-Prüfung der Standorte, Bosse/Level/Ass, Präzedenzfall
-  Vorstands-Bosskarten (`cls:"Vorstand"`) beachten. Der Übersetzer prüft alle deutschen Namen im
-  Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
-  am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
-  **Stand 2026-12-14 (Programmierer):** Bericht `audit_reports/gen8.md` erstellt und committet
-  (PR gegen magical-cray). Wartet auf Gegencheck durch Andi und Antworten auf die 4 Fragen in
-  Teil 6 — danach Umsetzungs-Task formulieren.
-
 - [ ] **T9 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
   Nutzerfund (Andi, 2026-12-12): zwei Runs heißen beide „Andi", haben aber verschiedene Sync-Codes,
   ein gemeinsames Laden aller Runs ist nicht möglich. Ursache (kein Bedienfehler): Ein Sync-Code
@@ -77,6 +65,11 @@
 
 ## Erledigte Tasks
 
+- [x] **T6 — Galar-Rechercheaudit inkl. DLC** (erledigt v1.9.99, 2026-12-14). Bericht
+  `audit_reports/gen8.md` erstellt, von Andi freigegeben und direkt umgesetzt (Naturzone als 17
+  Areale, beide DLCs als eigene Regionsgruppen, Rüstungsinsel-Level nach Champ-Titel,
+  Schwerthold/Schildrich-Episode ja, reine Champion-Cup-Rückkämpfe nein). Restpunkte (fehlende
+  Spezies #891–898, DLC-Trainer-Sprites) in `BACKLOG.md` Abschnitt 1.
 - [x] **T4 — Drei Lücken in `BACKLOG.md` nachgetragen** (erledigt vom Projektleiter auf direkte
   Zuweisung des Nutzers, 2026-11-06, reine Doku → kein `APP_VERSION`-Bump). BACKLOG.md Abschnitt 1
   um Schwert/Schild-DLC, Sinnoh-Exklusivstandorte und Karmesin/Purpur (Gen 9) inkl. DLC ergänzt;

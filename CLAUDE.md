@@ -22,8 +22,8 @@ mühsam neu rekonstruieren muss. Regel seit einer frühen, irreversibel abgestü
 Ein Nuzlocke-Run-Tracker für Pokémon-Randomizer-Runs, als einzelne selbstständige HTML-Datei
 (Vanilla JS, kein Build-Schritt, kein Framework) gebaut, veröffentlicht als Claude-Artifact
 und zusätzlich als installierbare Offline-PWA über Netlify. Ziel-Meilenstein **"Version 2.0"**
-ist erreicht, sobald **alle Editionen vollständig vorhanden sind** (aktuell: Schwert/Schild-DLC
-und einzelne, im Changelog dokumentierte Datenlücken fehlen noch, siehe "Offener Backlog" unten).
+ist erreicht, sobald **alle Editionen vollständig vorhanden sind** (Schwert/Schild-DLC seit v1.9.99
+vorhanden; offen u.a. Karmesin/Purpur-DLC, Alola-Audit und einzelne Datenlücken, siehe "Offener Backlog" unten).
 
 Repo: `github.com/RadoSantar/Nuzlocke-Tracker`, Branch `claude/magical-cray-d6vvlx`
 (= auch GitHub-Standard-Branch). Live-Artifact: `https://claude.ai/artifact/DuhLSvkBi5S43eBS8pnGF7`.
@@ -174,6 +174,12 @@ sofort nach Rückgabe des Rechercheurs committet. Prüfende Rollen melden nur, s
 - `justify-content:center`/`align-items:center` per Flex/Grid bei potenziell überlaufendem
   scrollbaren Inhalt vermeiden (Überlauf wird einseitig unerreichbar) — `margin:auto` auf dem
   Kind in normalem Block-Fluss bevorzugen.
+- Wird ein Standort umbenannt, alte→neue id in `LOCATION_ID_ALIASES` eintragen (sonst verliert
+  ein laufender Run still seine Fänge dort); `syncLocations()` hält zusätzlich Einträge an
+  entfallenen Orten als eigene Standorte. Alles, was `syncLocations()`/`normalizeState()` lesen,
+  muss VOR `bootstrapActiveSave();` deklariert sein — eine spätere `const` liegt beim Booten noch
+  in der Temporal Dead Zone, der Fehler wird still geschluckt und ein leerer Spielstand angelegt
+  (v1.9.99, nur per Playwright mit echtem Altspielstand aufgefallen).
 - Existenzlücken (komplett fehlender Standort, z.B. Urzeithöhle/Safari-Zone) werden von einer
   Reihenfolge-Verifikation NICHT mitgefunden — das ist eine andere Prüfungsart, beide bei Audits
   explizit einzeln einplanen.

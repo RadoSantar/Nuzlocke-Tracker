@@ -8,7 +8,7 @@ Angelegt als Task T3 (Projektleiter, 2026-11-06). Bei neuen Berichten hier ergä
 |---|---|---|---|
 | `gen5.md` | Gen 5 (Einall: Schwarz/Weiß, Schwarz2/Weiß2) | Rechercheaudit Runde 2 (Standorte/Bosse/Level) | ✅ **umgesetzt in v1.9.38** (6 Funde) |
 | `gen6.md` | Gen 6 (Kalos: X/Y) | Rechercheaudit Runde 2 (Standorte/Bosse/Level) | ✅ **umgesetzt in v1.9.39/v1.9.40** (9 Bosskarten + mehrere Korrekturen) |
-| `gen8.md` | Gen 8 (Galar: Schwert/Schild inkl. Rüstungsinsel + Kronen-Schneelande) | Rechercheaudit Neu (Standorte/Reihenfolge/Bosse/Level + Übersetzer-Prüfung), T6 | ⏳ **recherchiert 2026-12-14, noch nicht umgesetzt** — wartet auf Gegencheck + 4 offene Fragen (Teil 6) |
+| `gen8.md` | Gen 8 (Galar: Schwert/Schild inkl. Rüstungsinsel + Kronen-Schneelande) | Rechercheaudit Neu (Standorte/Reihenfolge/Bosse/Level + Übersetzer-Prüfung), T6 | ✅ **umgesetzt in v1.9.99** (Orte, Naturzone 17 Areale, ~20 Bosseinträge, beide DLCs) |
 | `order-gen1-3.md` | Gen 1-3 (Kanto/Johto/Hoenn, alle 10 Editionen) | Standort-**Reihenfolge**-Verifikation | ✅ **umgesetzt in v1.9.50** (15 Korrekturen) |
 | `gen5-sprites.md` | Gen 5 (Einall) | Sprite-Konsistenz-Audit, Teil 1 | ✅ **umgesetzt in v1.9.42** (15 von 16 ersetzt) |
 | `gen4-sprites.md` | Gen 4 (Sinnoh) | Sprite-Konsistenz-Audit, Teil 2 | ✅ **umgesetzt in v1.9.43** (1 von 4 ersetzt: Barry) |
