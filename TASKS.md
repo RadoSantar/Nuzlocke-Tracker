@@ -33,7 +33,6 @@
   Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
   am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
 
- claude/project-thread-0xfsao
 - [ ] **T9 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
   Nutzerfund (Andi, 2026-12-12): zwei Runs heißen beide „Andi", haben aber verschiedene Sync-Codes,
   ein gemeinsames Laden aller Runs ist nicht möglich. Ursache (kein Bedienfehler): Ein Sync-Code
@@ -72,7 +71,6 @@
   Vorstands-Bosskarten wie Faba/Plumeria). Der Übersetzer prüft alle deutschen Namen. Bericht
   sofort committen und dem Nutzer vorlegen — noch KEINE Änderung am App-Code. Vom Nutzer
   eingeplant, Start erst auf seine Freigabe. (vorgeschlagen: Projektleiter, 2026-12-11)
-claude/magical-cray-d6vvlx
 
 ## Erledigte Tasks
 
