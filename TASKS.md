@@ -33,6 +33,24 @@
   Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
   am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
 
+- [ ] **T7 — Karmesin/Purpur-Rechercheaudit inkl. DLC (Rechercheur + Übersetzer), nach T6** —
+  v2.0-Kriterium "alle Editionen vollständig": Für Gen 9 gibt es weder einen Bericht noch Daten zu
+  den DLC-Gebieten in der App (BACKLOG.md Abschnitt 1, `audit_reports/INDEX.md` "Fehlende
+  Berichte"). Der Rechercheur erstellt `audit_reports/gen9.md` nach Muster `gen6.md`: Hauptspiel
+  plus "Die türkisgrüne Maske" (Kitakami) und "Die Indigoblaue Scheibe" (Blaubeer-Akademie),
+  Existenz- UND Reihenfolge-Prüfung der Standorte (beide Prüfungsarten einzeln einplanen), Bosse/
+  Level/Ass, Präzedenzfall Vorstands-Bosskarten (`cls:"Vorstand"`) beachten. Der Übersetzer prüft
+  alle deutschen Namen. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch
+  KEINE Änderung am App-Code. Vom Nutzer eingeplant, Start erst auf seine Freigabe.
+  (vorgeschlagen: Projektleiter, 2026-12-11)
+- [ ] **T8 — Alola-Rechercheaudit (Rechercheur + Übersetzer), nach T7** — Der frühere Bericht
+  `gen7.md` ging verloren (BACKLOG.md Abschnitt 1, `audit_reports/INDEX.md`). Der Rechercheur
+  erstellt `audit_reports/gen7.md` nach Muster `gen6.md` für Sonne/Mond und Ultrasonne/Ultramond:
+  Existenz- UND Reihenfolge-Prüfung, Bosse/Level/Ass (inkl. Inselprüfungen/Totems und
+  Vorstands-Bosskarten wie Faba/Plumeria). Der Übersetzer prüft alle deutschen Namen. Bericht
+  sofort committen und dem Nutzer vorlegen — noch KEINE Änderung am App-Code. Vom Nutzer
+  eingeplant, Start erst auf seine Freigabe. (vorgeschlagen: Projektleiter, 2026-12-11)
+
 ## Erledigte Tasks
 
 - [x] **T4 — Drei Lücken in `BACKLOG.md` nachgetragen** (erledigt vom Projektleiter auf direkte
