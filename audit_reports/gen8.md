@@ -265,6 +265,7 @@ Silembrim (Hatterene), Brimova (Hatenna), Brimano (Hattrem), Urgl (Cramorant), W
 ## Teil 6: Offene Fragen an Andi (vor der Umsetzung)
 
 1. **Naturzone:** 17 Einzelareale (Empfehlung) oder 2 Sammelkacheln Süd/Nord? (siehe 1.3)
+   → **Entschieden (Andi, 2026-12-14): 17 einzelne Areale.**
 2. **DLC-Einordnung:** Vorschlag: Rüstungsinsel und Kronen-Schneelande als eigene
    Regionsgruppen in `GALAR_LOCATIONS` hinter dem Hauptspiel (wie Paldea mit mehreren Gruppen),
    da beide frei zugänglich sind und meist nach dem Hauptspiel gespielt werden.
