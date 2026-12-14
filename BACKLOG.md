@@ -26,6 +26,9 @@ bereits neu recherchiert).
   `CLAUDE.md` → "Projektzweck". Prüfen, ob/wie weit die DLC-Gebiete in der App überhaupt
   vorhanden sind, und im Zuge des Galar-Audits (Punkt direkt darüber, Task T6) mit recherchieren.
   Quelle: `CLAUDE.md` Projektzweck; Archiv Zeile 15.
+  **Stand T6 (2026-12-14):** Galar inkl. beider DLCs neu recherchiert → `audit_reports/gen8.md`
+  (Hauptspiel: 4 falsche Ortsnamen, 6+ fehlende Standorte inkl. Naturzone, ~15 fehlende/falsche
+  Bosseinträge; DLC: 32 Areale + Bosse). Umsetzung offen, wartet auf Gegencheck durch Andi.
 - [ ] **Sinnoh-Exklusivstandorte prüfen:** beim Karten-Rollout (v1.9.94) nur aus dem bestehenden
   Code übernommen, nie recherchiert — sind "Zerrwelt"/"Eisenruinen" wirklich Platin-exklusiv und
   "Untergrundhöhlen"/"Hamanasu-Park" wirklich BDSP-exklusiv, oder fehlt einer Edition ein Standort,

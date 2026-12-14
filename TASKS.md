@@ -32,6 +32,9 @@
   Vorstands-Bosskarten (`cls:"Vorstand"`) beachten. Der Übersetzer prüft alle deutschen Namen im
   Bericht. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch KEINE Änderung
   am App-Code. (vorgeschlagen: Projektleiter, 2026-11-06)
+  **Stand 2026-12-14 (Programmierer):** Bericht `audit_reports/gen8.md` erstellt und committet
+  (PR gegen magical-cray). Wartet auf Gegencheck durch Andi und Antworten auf die 4 Fragen in
+  Teil 6 — danach Umsetzungs-Task formulieren.
 
 - [ ] **T9 — Benutzer-Sync: mehrere Runs unter einem gemeinsamen Code (Supabase-Schema + UI)** —
   Nutzerfund (Andi, 2026-12-12): zwei Runs heißen beide „Andi", haben aber verschiedene Sync-Codes,
