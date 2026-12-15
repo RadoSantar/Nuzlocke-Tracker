@@ -14,7 +14,7 @@ verändert) bzw. auf `audit_reports/*.md`.
 Ordner haben (Gen 7/8 — siehe Punkt direkt darunter; Gen 6 war ebenfalls betroffen, wurde aber
 bereits neu recherchiert).
 
-- [ ] **Alola (Sonne/Mond/USUM), Galar (Schwert/Schild):** komplette Neu-Recherche nötig —
+- [ ] **Alola (Sonne/Mond/USUM)** (~~Galar~~ erledigt v1.9.99, `audit_reports/gen8.md`)**:** komplette Neu-Recherche nötig —
   **kein Bericht in `audit_reports/` vorhanden** (frühere Detailberichte `gen7.md`/`gen8.md`
   verloren, nur Kurzfassung im Changelog erhalten), inkl. Reihenfolge-Verifikation. Stilvorlage:
   `audit_reports/gen5.md`/`gen6.md`. Präzedenzfall
@@ -22,10 +22,22 @@ bereits neu recherchiert).
   eigene `cls:"Vorstand"`-Bosskarten rein (z.B. Alola: Faba/Plumeria), nicht nur der Teamboss
   selbst.
   Quelle: Archiv Zeile 1420-1423, 1427-1431.
-- [ ] **Schwert/Schild-DLC (Isle of Armor, Crown Tundra):** ausdrückliches v2.0-Kriterium laut
+- [x] ~~**Schwert/Schild-DLC (Isle of Armor, Crown Tundra):** ausdrückliches v2.0-Kriterium laut
   `CLAUDE.md` → "Projektzweck". Prüfen, ob/wie weit die DLC-Gebiete in der App überhaupt
   vorhanden sind, und im Zuge des Galar-Audits (Punkt direkt darüber, Task T6) mit recherchieren.
   Quelle: `CLAUDE.md` Projektzweck; Archiv Zeile 15.
+  **Stand T6 (2026-12-14):** Galar inkl. beider DLCs neu recherchiert → `audit_reports/gen8.md`
+  (Hauptspiel: 4 falsche Ortsnamen, 6+ fehlende Standorte inkl. Naturzone, ~15 fehlende/falsche
+  Bosseinträge; DLC: 32 Areale + Bosse).~~ **Umgesetzt in v1.9.99.**
+- [ ] **Galar-Reste aus T6 (v1.9.99):** (1) `SPECIES` endet bei #890 Endynalos, #891–898 (Dakuma,
+  Wulaosu, Zarude, Regieleki, Regidrago, Polaross, Phantoross, Coronospa) und die Hisui-Arten
+  #899–905 fehlen — deshalb ist Mastrichs Ass vorerst Grandiras statt Wulaosu und der Ross-Kampf
+  ohne Ass; Nachtragen verschiebt Indizes (Sprite-Zuordnung `sprites/modern/N.webp` prüfen!).
+  (2) Kein Trainer-Sprite für Mastrich, Sophora, Saverio, Peony, Schwerthold, Schildrich und
+  Polaross/Phantoross (Platzhalter „?“; Showdown-Sprites per Proxy nicht erreichbar).
+  (3) Level des Schwerthold/Schildrich-Kampfs im Schlummerwald unbelegt, daher nur der
+  Energiewerk-Kampf als Karte. (4) Ob „Milotic-See (Norden)“ schon vor dem 3. Orden betretbar
+  ist, war nicht eindeutig belegt (steht vorläufig in Naturzone Süd). Quelle: `audit_reports/gen8.md`.
 - [ ] **Sinnoh-Exklusivstandorte prüfen:** beim Karten-Rollout (v1.9.94) nur aus dem bestehenden
   Code übernommen, nie recherchiert — sind "Zerrwelt"/"Eisenruinen" wirklich Platin-exklusiv und
   "Untergrundhöhlen"/"Hamanasu-Park" wirklich BDSP-exklusiv, oder fehlt einer Edition ein Standort,
