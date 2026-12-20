@@ -45,9 +45,12 @@ bereits neu recherchiert).
   (Punkt weiter unten).
   Quelle: Archiv Zeile 796-810.
 - [ ] **Karmesin/Purpur (Gen 9) inkl. DLC (Die türkisgrüne Maske, Die Indigoblaue Scheibe):**
-  Status unbekannt — weder Audit-Bericht noch bisheriger Backlog-Punkt. Zählt zum v2.0-Kriterium
-  "alle Editionen vollständig"; Rechercheaudit nötig (Hauptspiel + DLC, Existenz und Reihenfolge).
-  Quelle: Abgleich Projektleiter 2026-11-06 (T4); siehe `audit_reports/INDEX.md` "Fehlende Berichte".
+  Zählt zum v2.0-Kriterium "alle Editionen vollständig". **Audit-Bericht erstellt (T7, 2026-12-20):**
+  `audit_reports/gen9.md` — Hauptspiel: 21 fehlende Fanggebiete, 1 falscher Ortsname, Dublette
+  Westliche Zone 1, fehlende Bosse Nemila/Pepper/Clavel/KI/Koraidon-Miraidon, Herrscher-4-
+  Versionsunterschied; DLC: 18 Kitakami-Gebiete + 6 Tera-Kuppel-Gebiete, ~20 Bosseinträge, Spezies
+  #1009–1025 fehlen. Umsetzung wartet auf Andis Gegencheck (Fragen in Teil 0.3 des Berichts).
+  Quelle: Abgleich Projektleiter 2026-11-06 (T4); `audit_reports/gen9.md`.
 - [ ] **Einall (Schwarz2/Weiß2) — komplettes Postgame:** Rückkehr nach West-Einall (~15
   Standorte: Avenitia/Route 1-3/Gavina/Orion City/Septerna City/Wunderbrücke/P2-Labor/
   Route 17-18/Schwarzes Hochhaus-Weiße Baumhöhle) fehlt komplett.
