@@ -9,6 +9,7 @@ Angelegt als Task T3 (Projektleiter, 2026-11-06). Bei neuen Berichten hier ergä
 | `gen5.md` | Gen 5 (Einall: Schwarz/Weiß, Schwarz2/Weiß2) | Rechercheaudit Runde 2 (Standorte/Bosse/Level) | ✅ **umgesetzt in v1.9.38** (6 Funde) |
 | `gen6.md` | Gen 6 (Kalos: X/Y) | Rechercheaudit Runde 2 (Standorte/Bosse/Level) | ✅ **umgesetzt in v1.9.39/v1.9.40** (9 Bosskarten + mehrere Korrekturen) |
 | `gen8.md` | Gen 8 (Galar: Schwert/Schild inkl. Rüstungsinsel + Kronen-Schneelande) | Rechercheaudit Neu (Standorte/Reihenfolge/Bosse/Level + Übersetzer-Prüfung), T6 | ✅ **umgesetzt in v1.9.99** (Orte, Naturzone 17 Areale, ~20 Bosseinträge, beide DLCs) |
+| `gen9.md` | Gen 9 (Paldea: Karmesin/Purpur inkl. Türkisgrüne Maske + Indigoblaue Scheibe + Epilog) | Rechercheaudit Neu (Existenz/Reihenfolge/Bosse/Level + Übersetzer-Prüfung), T7 | ⏳ **recherchiert, noch nicht umgesetzt** (wartet auf Andis Gegencheck, Fragen in Teil 0.3) |
 | `order-gen1-3.md` | Gen 1-3 (Kanto/Johto/Hoenn, alle 10 Editionen) | Standort-**Reihenfolge**-Verifikation | ✅ **umgesetzt in v1.9.50** (15 Korrekturen) |
 | `gen5-sprites.md` | Gen 5 (Einall) | Sprite-Konsistenz-Audit, Teil 1 | ✅ **umgesetzt in v1.9.42** (15 von 16 ersetzt) |
 | `gen4-sprites.md` | Gen 4 (Sinnoh) | Sprite-Konsistenz-Audit, Teil 2 | ✅ **umgesetzt in v1.9.43** (1 von 4 ersetzt: Barry) |
@@ -33,8 +34,6 @@ verifiziert). Köpfe wurden entsprechend korrigiert.
   verloren, bevor sie je committet wurden — nur eine Kurzfassung überlebte im Changelog. `gen6.md`
   (Kalos) war vom selben Verlust betroffen, wurde aber bereits komplett neu recherchiert (siehe
   oben). Siehe `BACKLOG.md` Abschnitt 1 für den offenen Punkt.
-- **Karmesin/Purpur (Gen 9) inkl. DLC**: noch nie auditiert, kein Bericht vorhanden. Zählt zum
-  v2.0-Kriterium "alle Editionen vollständig" — siehe `BACKLOG.md` Abschnitt 1.
 - Kein eigener Bericht existiert für die Gen-1-3/Gen-4-Vollaudits (Standorte/Bosse/Level, nicht nur
   Reihenfolge oder Sprites) — deren Funde wurden direkt umgesetzt (u.a. v1.9.35 für Sinnoh), ohne
   dass ein Detailbericht im Repo abgelegt wurde. Da bereits umgesetzt, kein offener Handlungsbedarf,

@@ -55,6 +55,8 @@
   alle deutschen Namen. Bericht sofort committen und dem Nutzer zum Gegenchecken vorlegen — noch
   KEINE Änderung am App-Code. Vom Nutzer eingeplant, Start erst auf seine Freigabe.
   (vorgeschlagen: Projektleiter, 2026-12-11)
+  **Stand 2026-12-20:** Bericht `audit_reports/gen9.md` erstellt und committet, wartet auf Andis
+  Gegencheck und die Entscheidungen in Teil 0.3; App-Code noch unverändert.
 - [ ] **T8 — Alola-Rechercheaudit (Rechercheur + Übersetzer), nach T7** — Der frühere Bericht
   `gen7.md` ging verloren (BACKLOG.md Abschnitt 1, `audit_reports/INDEX.md`). Der Rechercheur
   erstellt `audit_reports/gen7.md` nach Muster `gen6.md` für Sonne/Mond und Ultrasonne/Ultramond:
